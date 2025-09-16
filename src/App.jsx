@@ -1,4 +1,4 @@
-import TaskTracker from "./TaskTracker";
+import TaskTracker from "./components/TaskTracker";
 
 function App() {
   return <TaskTracker />;
